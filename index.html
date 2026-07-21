@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> formulaire</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="Style.css">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    </head>
+    <body>
+        <fieldset class="Section1">
+         <form method="post" action="traitement.php">
+            <h1>Formulaire</h1>
+        <label for="surname"> Entrez votre nom complet </label><br>
+        <input type="text" id="name" name="name" placeholder=" Ex:KOUAGOU elvic" autocomplete="on" autofocus="autofocus" required="required"><br><br>
+        <label for="number">Quel est votre date de naissance ?</label><br>
+        <input type="date" id="age" name="date" required="required"><br><br>
+        <label for="email">Quel est votre email</label><br>
+        <input type="email" id="email" name="email" placeholder="Symphorose@gmail.com" autofocus="autofocus" required="required"><br><br>
+        <label for="mot de passe">Entrez votre mot de passe</label><br>
+        <input type="password" id="password" name="password"  autofocus="autofocus" required="required"><br><br>
+         Quel est votre sexe ?<br>
+        <label for="texte">Feminin</label>
+        <input type="radio" id="un" value="1" name="sexe">
+        <label for="texte">Masculin</label>
+       <input type="radio" id="sexe" value="sexe" name="sexe" required="required"><br><br>
+Pays de provenance
+          <select name ="pays">
+                 <option value="KENYA">KENYA</option>
+                 <option value="TOGO">TOGO</option>
+                 <option value="NIGER">NIGER</option>
+                 <option value="NIGERIA">NIGERIA</option>
+                 <option value="CONGO">CONGO</option>
+                 <option value="CAMEROUN">CAMEROUN</option>
+                 <option value="GUINEE">GUINEE</option>
+                 <option value="BENIN">BENIN</option><br>
+           </select><br><br>
+           Centre d'interet<br><br>
+           <label for="texte">Informatique</label>
+           <input type="radio" name="texte">
+           <label for="texte">Sport</label>
+           <input type="radio" name="texte">
+            <label for="texte">Musique</label>
+            <input type="radio" name="texte"><br><br>
+            <div class="Message">
+                <label>Message</label>
+                <input type="text" id="message" name="message">
+            </div><br>
+            <input type="submit" value="Envoyer">
+         </form>
+                 </body>
+</html>
